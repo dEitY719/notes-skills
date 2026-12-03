@@ -5,6 +5,7 @@ description: >-
   Use for `/notes:insight` or "capture this reusable pattern from the chat".
   Do NOT use for 삽질 blog posts (notes:blog-dev-learnings), postmortems
   (notes:rca), or work logs (notes:task-history).
+disable-model-invocation: true
 allowed-tools: Bash, Read, Edit, Write, Grep, Glob
 license: MIT
 metadata:

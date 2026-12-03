@@ -5,6 +5,7 @@ description: >-
   `/notes:task-history` or "record what I did this session". Do NOT use for reusable
   patterns (notes:insight), postmortems (notes:rca), or vault notes
   (pkm:obsidian-clip-session).
+disable-model-invocation: true
 allowed-tools: Read, Write, Edit, Bash, Glob, Grep
 license: MIT
 metadata:
