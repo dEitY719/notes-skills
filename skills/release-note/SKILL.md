@@ -4,6 +4,7 @@ description: >-
   두 릴리즈 사이 git 히스토리를 사용자 관점 테마로 묶은 한국어 릴리즈 노트 작성. Use for
   `/notes:release-note`, "릴리즈 노트 만들어줘". Do NOT use for 대화 기반 기록 — 작업 로그는
   notes:task-history, 장애 분석은 notes:rca.
+disable-model-invocation: true
 allowed-tools: Read, Bash, Grep, Glob, Write, Edit
 license: MIT
 metadata:

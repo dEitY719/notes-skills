@@ -4,6 +4,7 @@ description: >-
   장애·버그·반복 실수의 Root Cause Analysis 보고서 작성. Use for `/notes:rca`, "RCA 써줘",
   or "document this incident as a postmortem". Do NOT use for narrative 삽질 blog
   posts (notes:blog-dev-learnings) or daily work logs (notes:task-history).
+disable-model-invocation: true
 allowed-tools: Read, Glob, Grep, Write, Edit, Bash, AskUserQuestion
 license: MIT
 metadata:
