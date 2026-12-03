@@ -67,8 +67,7 @@ Read `references/jira-template.md` for the JIRA Description-pasteable text block
 
 ### Step 5: Generate PR format (conditional)
 
-Read `references/pr-template.md` for the markdown PR template. Skip entirely if no
-commits exist in the conversation.
+Read `references/pr-template.md` for the markdown PR template. Skip entirely if no commits exist in the conversation.
 
 ### Step 6: Write to file
 
