@@ -70,8 +70,7 @@ bash "$_cc" <anchor> [<head-ref>]
 - 독립 `fix:` → "버그 수정" 섹션
 - 독립 `refactor:` → "리팩토링" 섹션
 
-그룹핑 휴리스틱, **테마 네이밍 규칙**, 흔한 실수 체크리스트는
-`references/grouping-heuristics.md` 참고.
+그룹핑 휴리스틱, **테마 네이밍 규칙**, 흔한 실수 체크리스트는 `references/grouping-heuristics.md` 참고.
 
 ### 4. 릴리즈 노트 작성
 
